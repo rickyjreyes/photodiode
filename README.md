@@ -349,3 +349,13 @@ The repository therefore reports what was measured, what was predicted, what rep
 If citing this artifact package, reference the repository commit hash of the canonical run together with `summary.json` for exact scalar reproducibility.
 
 > [Placeholder — author affiliation and formal citation to be added.]
+
+## Licence
+
+**All rights reserved.** You may run this repository for non-commercial scientific review,
+verification and replication, and publish what you find, including criticism. Any other use,
+including commercial use and redistribution, needs the author's written permission, and no patent
+licence is granted. The [LICENSE](LICENSE) has the full terms. It is a custom licence that legal
+counsel has not yet reviewed.
+
+Third-party material and works published elsewhere keep their own licences.
